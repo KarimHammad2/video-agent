@@ -1,0 +1,618 @@
+/* Child Care Business Growth — brand system */
+.ccbg-brand {
+  --ccbg-teal: #1eb8b5;
+  --ccbg-magenta: #d92d7d;
+  --ccbg-yellow: #f5b633;
+  --ccbg-black: #0a0a0b;
+  --ccbg-elevated: #131316;
+  --ccbg-surface: #1a1a1e;
+  --ccbg-surface-2: #222228;
+  --ccbg-border: #2e2e35;
+  --ccbg-text: #f3f3f5;
+  --ccbg-muted: #9b9baa;
+  --ccbg-radius: 10px;
+  --paper: var(--ccbg-black);
+  --ink: var(--ccbg-text);
+  --line: var(--ccbg-border);
+  --background: var(--ccbg-black);
+  --foreground: var(--ccbg-text);
+  --radius: var(--ccbg-radius);
+}
+
+.ccbg-brand:not(.dark) {
+  --ccbg-black: #ffffff;
+  --ccbg-elevated: #ffffff;
+  --ccbg-surface: #ffffff;
+  --ccbg-surface-2: #f5f6f8;
+  --ccbg-border: #e6e8ee;
+  --ccbg-text: #141418;
+  --ccbg-muted: #656575;
+  --paper: #ffffff;
+  --ink: #141418;
+  --line: #e6e8ee;
+}
+
+.ccbg-brand:not(.dark) .archive-shell,
+.ccbg-brand:not(.dark) .sidebar,
+.ccbg-brand:not(.dark) .topbar,
+.ccbg-brand:not(.dark) .page-scroll {
+  background: #ffffff;
+}
+
+.ccbg-brand:not(.dark) .sidebar {
+  border-right-color: var(--ccbg-border);
+}
+
+.ccbg-brand:not(.dark) .canvas-stage {
+  background: #f0f2f6;
+  border-color: var(--ccbg-border);
+}
+
+.ccbg-brand:not(.dark) .stage-paper {
+  background-color: #f4f5f8;
+  background-image: radial-gradient(#d5d8e0 0.65px, transparent 0.65px);
+}
+
+.ccbg-brand:not(.dark) .collection-zone {
+  background: #ffffffee;
+  box-shadow: 0 4px 16px #1414180a;
+}
+
+.ccbg-brand:not(.dark) .media-tile {
+  border-color: #ffffff;
+  box-shadow: 0 4px 14px #1414181a;
+}
+
+.ccbg-brand:not(.dark) .command-overlay {
+  background: #14141855;
+}
+
+.ccbg-brand:not(.dark) .player-shell video {
+  background: #0f0f12;
+}
+
+.ccbg-brand:not(.dark) .photo-stage {
+  background: #e8eaef;
+}
+
+.ccbg-brand,
+.ccbg-brand body {
+  font-family: var(--font-brand), 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.ccbg-brand .archive-shell {
+  background: var(--ccbg-black);
+}
+
+.ccbg-brand .sidebar {
+  background: var(--ccbg-elevated);
+  border-right-color: var(--ccbg-border);
+  border-radius: 0;
+}
+
+.ccbg-brand .brand-row {
+  height: auto !important;
+  min-height: unset;
+  margin-bottom: 18px;
+  align-items: center;
+  padding: 4px 2px 12px;
+  gap: 6px;
+}
+
+.ccbg-brand .brand-row--open {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--ccbg-border);
+}
+
+.ccbg-brand .brand-row--open .sidebar-toggle {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.ccbg-brand .brand-row--open + .nav-label {
+  margin-top: 2px;
+}
+
+.ccbg-brand .brand-logo-link {
+  display: block;
+  line-height: 0;
+  flex: 0 0 auto;
+  width: fit-content;
+  max-width: calc(100% - 36px);
+}
+
+.ccbg-brand .ccbg-logo-svg {
+  width: 152px;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.ccbg-brand .brand-mark-collapsed {
+  width: 40px;
+  height: auto;
+  padding: 4px 2px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+}
+
+.ccbg-brand .ccbg-logo-mark {
+  width: 28px;
+  height: auto;
+  display: block;
+}
+
+.ccbg-brand .sidebar .nav-label.collections-label {
+  margin-top: 6px;
+}
+
+.ccbg-brand .brand-name,
+.ccbg-brand .canvas-heading h1,
+.ccbg-brand .canvas-heading h1 em,
+.ccbg-brand .page-header h1,
+.ccbg-brand .overview-hero h1,
+.ccbg-brand .drawer-header h2,
+.ccbg-brand .detail-header h1,
+.ccbg-brand .collection-body h2,
+.ccbg-brand .canvas-preview-head h2 {
+  font-family: var(--font-brand), 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.ccbg-brand .canvas-heading h1 em,
+.ccbg-brand .canvas-preview-head h2 em,
+.ccbg-brand .hero-accent {
+  color: var(--ccbg-yellow);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.ccbg-brand .eyebrow {
+  color: var(--ccbg-muted);
+  letter-spacing: 0.14em;
+}
+
+.ccbg-brand .eyebrow-line {
+  background: linear-gradient(90deg, var(--ccbg-teal), var(--ccbg-yellow), var(--ccbg-magenta));
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+}
+
+.ccbg-brand .workspace-switch,
+.ccbg-brand .panel,
+.ccbg-brand .result-card,
+.ccbg-brand .collection-card,
+.ccbg-brand .source-card,
+.ccbg-brand .settings-panel,
+.ccbg-brand .command-panel,
+.ccbg-brand .new-collection,
+.ccbg-brand .dup-card,
+.ccbg-brand .duplicate-group,
+.ccbg-brand .folder-row,
+.ccbg-brand .settings-row {
+  background: var(--ccbg-surface);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+}
+
+.ccbg-brand .workspace-switch {
+  border-radius: var(--ccbg-radius);
+}
+
+.ccbg-brand .workspace-avatar {
+  background: linear-gradient(135deg, var(--ccbg-teal), #15918e);
+  color: #fff;
+  border-radius: var(--ccbg-radius);
+  font-weight: 800;
+}
+
+.ccbg-brand .nav-label {
+  color: var(--ccbg-muted);
+}
+
+.ccbg-brand .nav-item {
+  border-radius: var(--ccbg-radius);
+  color: var(--ccbg-muted);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.ccbg-brand .nav-item:hover,
+.ccbg-brand .source-row:hover,
+.ccbg-brand .tool-icon:hover {
+  background: var(--ccbg-surface-2);
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .nav-item.is-active,
+.ccbg-brand .collapsed-item.is-active {
+  background: color-mix(in srgb, var(--ccbg-teal) 18%, transparent);
+  color: var(--ccbg-teal);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ccbg-teal) 35%, transparent);
+}
+
+.ccbg-brand .nav-item.is-active svg {
+  color: var(--ccbg-teal);
+}
+
+.ccbg-brand .source-row {
+  border-radius: var(--ccbg-radius);
+  color: var(--ccbg-muted);
+}
+
+.ccbg-brand .drive-logo {
+  color: var(--ccbg-teal);
+}
+
+.ccbg-brand .dropbox-logo {
+  color: var(--ccbg-yellow);
+}
+
+.ccbg-brand .vimeo-logo {
+  color: var(--ccbg-magenta);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.ccbg-brand .source-logo--icon {
+  color: inherit;
+}
+
+.ccbg-brand .status-dot,
+.ccbg-brand .foot-dot,
+.ccbg-brand .sync-status i,
+.ccbg-brand .stage-legend i,
+.ccbg-brand .orbit-dot,
+.ccbg-brand .toast-pulse {
+  background: var(--ccbg-yellow);
+}
+
+.ccbg-brand .meter-track i {
+  background: linear-gradient(90deg, var(--ccbg-teal), var(--ccbg-yellow), var(--ccbg-magenta));
+  width: 96%;
+}
+
+.ccbg-brand .meter-track {
+  background: var(--ccbg-border);
+  border-radius: 99px;
+  height: 5px;
+}
+
+.ccbg-brand .topbar {
+  background: var(--ccbg-elevated);
+  border-bottom-color: var(--ccbg-border);
+}
+
+.ccbg-brand .breadcrumbs,
+.ccbg-brand .breadcrumbs strong {
+  color: var(--ccbg-muted);
+}
+
+.ccbg-brand .breadcrumbs strong {
+  color: var(--ccbg-text);
+  font-weight: 700;
+}
+
+.ccbg-brand .search-trigger {
+  background: var(--ccbg-surface);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+  color: var(--ccbg-muted);
+}
+
+.ccbg-brand .search-trigger kbd {
+  background: var(--ccbg-surface-2);
+  border-color: var(--ccbg-border);
+  border-radius: 6px;
+}
+
+.ccbg-brand .top-avatar,
+.ccbg-brand .profile-avatar {
+  background: linear-gradient(135deg, var(--ccbg-magenta), #a82266);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 999px;
+}
+
+.ccbg-brand .organize-button {
+  background: var(--ccbg-magenta);
+  border-radius: var(--ccbg-radius);
+  font-weight: 700;
+  font-size: 11px;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--ccbg-magenta) 45%, transparent);
+}
+
+.ccbg-brand .organize-button:hover {
+  background: #c42472;
+}
+
+.ccbg-brand .organize-button.is-running {
+  background: color-mix(in srgb, var(--ccbg-magenta) 85%, #000);
+}
+
+.ccbg-brand .quiet-button,
+.ccbg-brand .tool-icon,
+.ccbg-brand .bulk-bar button,
+.ccbg-brand .source-actions button,
+.ccbg-brand .detail-actions button,
+.ccbg-brand .detail-actions a {
+  background: var(--ccbg-surface);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .discover-search button {
+  background: var(--ccbg-magenta);
+  border-radius: var(--ccbg-radius);
+  font-weight: 700;
+}
+
+.ccbg-brand .discover-search {
+  background: var(--ccbg-surface);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+}
+
+.ccbg-brand .discover-search input {
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .discover-cinema-stage.canvas-stage {
+  background: #f0f2f6;
+  border: 1px solid var(--ccbg-border);
+}
+
+.ccbg-brand:not(.dark) .discover-cinema-stage.canvas-stage {
+  background: #f0f2f6;
+}
+
+.ccbg-brand .discover-cinema-layout.stage-paper {
+  background-color: #f4f5f8;
+  background-image: radial-gradient(#d5d8e0 0.65px, transparent 0.65px);
+  background-size: 18px 18px;
+}
+
+.ccbg-brand .discover-regroup button.active {
+  border-color: color-mix(in srgb, var(--ccbg-teal) 45%, var(--ccbg-border));
+  background: color-mix(in srgb, var(--ccbg-teal) 8%, var(--ccbg-surface));
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .canvas-page,
+.ccbg-brand .library-page,
+.ccbg-brand .overview-page {
+  background: transparent;
+}
+
+.ccbg-brand .canvas-heading p,
+.ccbg-brand .page-header p,
+.ccbg-brand .hero-sub,
+.ccbg-brand .drawer-header p {
+  font-family: var(--font-brand), sans-serif;
+  font-style: normal;
+  color: var(--ccbg-muted);
+  font-weight: 500;
+}
+
+.ccbg-brand .toolbar {
+  border-color: var(--ccbg-border);
+}
+
+.ccbg-brand .canvas-stage {
+  background: #0f0f12;
+  border-radius: var(--ccbg-radius);
+  border: 1px solid var(--ccbg-border);
+}
+
+.ccbg-brand .stage-paper {
+  background-color: #121218;
+  background-image: radial-gradient(#2a2a32 0.65px, transparent 0.65px);
+}
+
+.ccbg-brand .collection-zone {
+  background: color-mix(in srgb, var(--ccbg-elevated) 92%, transparent);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+}
+
+.ccbg-brand .zone-progress i {
+  background: var(--ccbg-teal);
+}
+
+.ccbg-brand .zone-0 .zone-progress i {
+  background: var(--ccbg-teal);
+}
+.ccbg-brand .zone-1 .zone-progress i {
+  background: var(--ccbg-yellow);
+}
+.ccbg-brand .zone-2 .zone-progress i {
+  background: var(--ccbg-magenta);
+}
+.ccbg-brand .zone-3 .zone-progress i {
+  background: var(--ccbg-teal);
+}
+.ccbg-brand .zone-4 .zone-progress i {
+  background: var(--ccbg-yellow);
+}
+.ccbg-brand .zone-5 .zone-progress i {
+  background: var(--ccbg-magenta);
+}
+
+.ccbg-brand .media-tile {
+  border-color: var(--ccbg-surface-2);
+  border-radius: 8px;
+  box-shadow: 0 6px 20px #0006;
+}
+
+.ccbg-brand .discover-canvas .discover-tile,
+.ccbg-brand .discover-canvas .discover-settled-thumb {
+  animation: none !important;
+  transition: none !important;
+}
+.discover-stage--settled .orbit-dot,
+.discover-stage--settled .discover-tile {
+  display: none;
+}
+
+.ccbg-brand .concept-chips span {
+  border-color: var(--ccbg-border);
+  background: var(--ccbg-surface);
+  color: var(--ccbg-muted);
+  border-radius: 999px;
+}
+
+.ccbg-brand .concept-chips span:nth-child(3n + 1) {
+  border-color: color-mix(in srgb, var(--ccbg-teal) 50%, var(--ccbg-border));
+  color: var(--ccbg-teal);
+}
+.ccbg-brand .concept-chips span:nth-child(3n + 2) {
+  border-color: color-mix(in srgb, var(--ccbg-yellow) 50%, var(--ccbg-border));
+  color: var(--ccbg-yellow);
+}
+.ccbg-brand .concept-chips span:nth-child(3n) {
+  border-color: color-mix(in srgb, var(--ccbg-magenta) 50%, var(--ccbg-border));
+  color: var(--ccbg-magenta);
+}
+
+.ccbg-brand .moments-block {
+  background: var(--ccbg-surface);
+  border-color: var(--ccbg-border);
+  border-radius: var(--ccbg-radius);
+}
+
+.ccbg-brand .moment-group a {
+  color: var(--ccbg-yellow);
+}
+
+.ccbg-brand .stat-strip strong {
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .stat-strip li:nth-child(3n + 1) strong {
+  color: var(--ccbg-teal);
+}
+.ccbg-brand .stat-strip li:nth-child(3n + 2) strong {
+  color: var(--ccbg-magenta);
+}
+.ccbg-brand .stat-strip li:nth-child(3n) strong {
+  color: var(--ccbg-yellow);
+}
+
+.ccbg-brand .intel-panel {
+  background: var(--ccbg-elevated);
+  border-color: var(--ccbg-border);
+}
+
+.ccbg-brand .intel-tabs button.active {
+  color: var(--ccbg-text);
+  border-bottom-color: var(--ccbg-magenta);
+}
+
+.ccbg-brand .scene-card.active,
+.ccbg-brand .transcript-line.active {
+  background: color-mix(in srgb, var(--ccbg-teal) 12%, transparent);
+  border-color: var(--ccbg-teal);
+}
+
+.ccbg-brand .transcript-line mark {
+  background: color-mix(in srgb, var(--ccbg-yellow) 35%, transparent);
+  color: var(--ccbg-text);
+}
+
+.ccbg-brand .playhead {
+  background: var(--ccbg-magenta);
+}
+
+.ccbg-brand .search-highlight {
+  background: color-mix(in srgb, var(--ccbg-yellow) 35%, transparent);
+  border-color: var(--ccbg-yellow);
+}
+
+.ccbg-brand .collection-drawer,
+.ccbg-brand .folder-modal,
+.ccbg-brand .clip-dialog {
+  background: var(--ccbg-elevated);
+  color: var(--ccbg-text);
+  border-radius: var(--ccbg-radius) 0 0 var(--ccbg-radius);
+}
+
+.ccbg-brand .layout-switcher button.selected,
+.ccbg-brand .stage-mode button.selected,
+.ccbg-brand .view-switch button.active {
+  background: color-mix(in srgb, var(--ccbg-magenta) 20%, transparent);
+  color: var(--ccbg-magenta);
+}
+
+.ccbg-brand [cmdk-item][data-selected='true'] {
+  background: color-mix(in srgb, var(--ccbg-teal) 15%, transparent);
+}
+
+.ccbg-brand .bulk-bar {
+  background: var(--ccbg-surface-2);
+  border-color: var(--ccbg-border);
+}
+
+.ccbg-brand .filled {
+  color: var(--ccbg-magenta);
+  fill: var(--ccbg-magenta);
+}
+
+.ccbg-brand .best-badge {
+  background: var(--ccbg-teal);
+}
+
+.ccbg-brand .status-pill {
+  border-color: color-mix(in srgb, var(--ccbg-teal) 45%, transparent);
+  color: var(--ccbg-teal);
+}
+
+.ccbg-brand .page-scroll::-webkit-scrollbar-thumb {
+  background: var(--ccbg-border);
+  border-radius: 99px;
+}
+
+.ccbg-brand .growth-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 28px;
+  margin-left: auto;
+}
+
+.ccbg-brand .growth-bars span {
+  width: 7px;
+  border-radius: 99px;
+  display: block;
+}
+
+.ccbg-brand .growth-bars .bar-teal {
+  height: 12px;
+  background: var(--ccbg-teal);
+}
+.ccbg-brand .growth-bars .bar-yellow {
+  height: 18px;
+  background: var(--ccbg-yellow);
+}
+.ccbg-brand .growth-bars .bar-magenta {
+  height: 26px;
+  background: var(--ccbg-magenta);
+}
+
+/* Remove legacy olive theme remnants */
+.ccbg-brand.dark .archive-shell,
+.ccbg-brand.dark .sidebar,
+.ccbg-brand.dark .topbar,
+.ccbg-brand.dark .panel,
+.ccbg-brand.dark .command-panel,
+.ccbg-brand.dark .intel-panel {
+  background: var(--ccbg-elevated);
+  color: var(--ccbg-text);
+  border-color: var(--ccbg-border);
+}

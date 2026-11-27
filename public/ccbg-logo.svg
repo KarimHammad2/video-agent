@@ -1,0 +1,8 @@
+<svg viewBox="0 0 152 68" width="152" height="68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Child Care Business Growth">
+  <text x="0" y="20" font-family="system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#1eb8b5" letter-spacing="-0.03em">Child Care</text>
+  <text x="0" y="40" font-family="system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#d92d7d" letter-spacing="-0.03em">Business</text>
+  <text x="0" y="60" font-family="system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#f5b633" letter-spacing="-0.03em">Growth</text>
+  <rect x="108" y="46" width="11" height="20" rx="5.5" fill="#1eb8b5"/>
+  <rect x="124" y="30" width="11" height="36" rx="5.5" fill="#f5b633"/>
+  <rect x="140" y="8" width="11" height="58" rx="5.5" fill="#d92d7d"/>
+</svg>
